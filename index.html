@@ -1,388 +1,308 @@
-<!DOCTYPE HTML>
-<html>
-	<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title>Rohan's Portfolio</title>
-	<meta name="viewport" content="width=device-width, initial-scale=1">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rohan Gazi | Software Developer</title>
+  <meta name="description" content="Rohan Gazi is a backend-focused software developer in West Yorkshire, building business applications, integrations, and database-driven systems with C#, .NET, and SQL Server.">
+  <meta name="color-scheme" content="light">
+  <meta property="og:title" content="Rohan Gazi | Software Developer">
+  <meta property="og:description" content="Backend-focused software developer building practical business systems with C#, .NET, and SQL Server.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/about.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23183B56'/%3E%3Ctext x='50' y='58' font-size='44' text-anchor='middle' fill='white' font-family='Arial,sans-serif'%3ERG%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-	<!-- Animate.css -->
-	<link rel="stylesheet" href="css/animate.css">
-	<!-- Bootstrap  -->
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<!-- Theme style  -->
-	<link rel="stylesheet" href="css/style.css">
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Rohan Gazi home">
+        <span class="brand-mark">RG</span>
+        <span class="brand-name">Rohan Gazi</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Open menu</span>
+        <span></span><span></span>
+      </button>
+      <div class="nav-menu" id="nav-menu">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </nav>
+  </header>
 
-	<!-- Modernizr JS -->
-	<script src="js/modernizr-2.6.2.min.js"></script>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">West Yorkshire, UK</p>
+          <h1>Hi, I'm Rohan.<br><span class="accent">I build practical software that makes work easier.</span></h1>
+          <p class="lead">I'm a backend-focused software developer working with C#, .NET, and SQL Server. I enjoy getting into the guts of business systems, understanding how things connect, and building solutions people can actually rely on day to day.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="Rohan%20Gazi.pdf" target="_blank" rel="noopener noreferrer">View CV (PDF)</a>
+            <a class="btn btn-secondary" href="Rohan%20Gazi.docx" target="_blank" rel="noopener noreferrer">Download DOCX</a>
+          </div>
+          <ul class="hero-meta" aria-label="Quick details">
+            <li><span class="meta-label">Current role</span><span class="meta-value">ERP Systems Developer at OE Electrics</span></li>
+            <li><span class="meta-label">Focus</span><span class="meta-value">Business apps, integrations, databases</span></li>
+          </ul>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-card">
+            <img src="images/about.jpg" alt="Portrait of Rohan Gazi" width="800" height="600" fetchpriority="high" decoding="async">
+            <div class="portrait-note">
+              <p class="portrait-name">Rohan Gazi</p>
+              <p class="portrait-role">Software Developer &middot; C# &middot; .NET</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-	</head>
-	<body>
-	<div id="colorlib-page">
-		<div class="container-wrap">
-		<a href="#" class="js-colorlib-nav-toggle colorlib-nav-toggle" data-toggle="collapse" data-target="#navbar" aria-expanded="false" aria-controls="navbar"><i></i></a>
-		<aside id="colorlib-aside" role="complementary" class="border js-fullheight">
-			<div class="text-center">
-				<div class="author-img" style="background-image: url(images/about.jpg);"></div>
-				<h1 id="colorlib-logo"><a>Rohan Gazi</a></h1>
-				<span class="position">Full-Stack .NET Developer | Azure | API Integrations</span>
-			</div>
-			<nav id="colorlib-main-menu" role="navigation" class="navbar">
-				<div id="navbar" class="collapse">
-					<ul>
-						<li class="active"><a href="#" data-nav-section="home">Home</a></li>
-						<li><a href="#" data-nav-section="about">About me</a></li>
-						<li><a href="#" data-nav-section="experience">Experience</a></li>
-						<li><a href="#" data-nav-section="skills">Skills</a></li>
-						<li><a href="#" data-nav-section="education">Education</a></li>
-						<li><a href="#" data-nav-section="blog">Portfolio</a></li>
-					</ul>
-				</div>
-			</nav>
-			
-			<div class="colorlib-footer">
-				<ul>
-					<li><a href="https://www.linkedin.com/in/rohan-gazi-b33485256/" class="btn btn-primary btn-learn" target="_blank" style="color: black;"><span>LinkedIn</span></a></li>
-					<li><a href="https://github.com/rohan3123" class="btn btn-primary btn-learn" target="_blank" style="color: black;"><span>GitHub</span></a></li>
-				</ul>
-			</div>
+    <section class="section" id="about">
+      <div class="container section-grid">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A bit about me</h2>
+        </div>
+        <div class="section-body prose">
+          <p>I've worked across support, development, and internal business systems, which has given me a pretty grounded view of software: it needs to solve a real problem, be maintainable, and make someone's day a little less frustrating.</p>
+          <p>Most of my commercial experience is in C#, .NET, and SQL Server. I've built and maintained backend services, payment workflows, CRM and ERP integrations, and internal tools used by teams across a business. I like digging into existing systems, figuring out why something behaves the way it does, and improving it without losing sight of the people using it.</p>
+          <p>Outside of work, I still like tinkering. I run my own NAS server, mess around with tech, and spend time learning about cars and motorbikes. When I'm not doing that, I'm usually playing guitar, making music, or getting lost in games like <em>Elden Ring</em>, <em>Pokémon</em>, and <em>Monster Hunter</em>. I also read a fair bit of technology and science fiction.</p>
+        </div>
+      </div>
+    </section>
 
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-heading section-heading-wide">
+          <p class="eyebrow">Experience</p>
+          <h2>Where I've been working</h2>
+          <p class="section-lead">A mix of commercial development, integrations, and hands-on problem solving.</p>
+        </div>
 
-		</aside>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>ERP Systems Developer</h3>
+                  <p class="timeline-company">OE Electrics Ltd</p>
+                </div>
+                <p class="timeline-date">April 2026 &ndash; Present</p>
+              </div>
+              <ul class="detail-list">
+                <li>Develop and maintain internal business applications using C#, .NET, and SQL Server, supporting warehouse, production, and wider business operations.</li>
+                <li>Built warehouse management functionality for barcode-driven stock transfers, including validation of items, quantities, batches, and serial numbers.</li>
+                <li>Develop integrations with SAP Business One, handling stock-related transactions and keeping business data consistent through its API.</li>
+                <li>Design SQL Server tables, relationships, and stored procedures to support new application features and business processes.</li>
+                <li>Modernise existing applications, including migrating legacy functionality from Visual Basic to C# and moving toward a newer IIS-hosted application architecture.</li>
+                <li>Maintain background services and automate application deployments using GitHub Actions, publish profiles, and internal IIS environments.</li>
+              </ul>
+            </div>
+          </article>
 
-		<div id="colorlib-main">
-			<section id="colorlib-hero" class="js-fullheight" data-section="home">
-				<div class="flexslider js-fullheight">
-					<ul class="slides">
-						<li style="background-image: url(images/img_bg_1.jpg);">
-							<div class="overlay"></div>
-							<div class="container-fluid">
-								<div class="row">
-									<div class="col-md-6 col-md-offset-3 col-md-pull-3 col-sm-12 col-xs-12 js-fullheight slider-text">
-										<div class="slider-text-inner js-fullheight">
-											<div class="desc" style="background-color: white; padding: 20px;">
-												<h1>Hi! <br>I'm Rohan</h1>
-												<h2>Backend-Focused .NET Developer building cloud-hosted business systems</h2>
-												<p>
-													<a class="btn btn-primary btn-learn" href="#" onclick="window.open('Rohan Gazi.pdf', '_blank')">
-														View CV in PDF <i class="icon-download4"></i>
-													</a>
-												</p>
-												<p>
-													<a class="btn btn-primary btn-learn" href="#" onclick="window.open('Rohan Gazi.docx', '_blank')">
-														View CV in DOCX <i class="icon-download4"></i>
-													</a>
-												</p>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</li>
-					</ul>
-				</div>
-			</section>
-		
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Software Developer</h3>
+                  <p class="timeline-company">Salon Tracker Software</p>
+                </div>
+                <p class="timeline-date">October 2025 &ndash; April 2026</p>
+              </div>
+              <ul class="detail-list">
+                <li>Developed new features for a business management platform using C# and Blazor, building components that integrated with the existing system.</li>
+                <li>Built the backend payment workflow using Stripe Payment Intents and developed a companion Android application in Kotlin to support Tap to Pay transactions.</li>
+                <li>Designed and implemented a HubSpot integration that automated CRM processes and reduced manual data entry by approximately 60%.</li>
+                <li>Developed UDP-based communication between separate application components, allowing systems to trigger events and share information.</li>
+                <li>Improved existing backend services, investigated production issues, and helped maintain deployments through Azure App Services and CI/CD pipelines.</li>
+              </ul>
+            </div>
+          </article>
 
-			<section class="colorlib-about" data-section="about">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-12">
-							<div class="row row-bottom-padded-sm animate-box" data-animate-effect="fadeInLeft">
-								<div class="col-md-12">
-									<div class="about-desc">
-										<span class="heading-meta">About Me</span>
-										<h2 class="colorlib-heading">Who Am I?</h2>
-										<p><strong>Hi, I'm Rohan Gazi.</strong> I am a backend-focused .NET Developer with experience building production-ready cloud applications, payment systems, and CRM integrations.</p>
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>Support Technician, progressing into Software Development</h3>
+                  <p class="timeline-company">Salon Tracker Software</p>
+                </div>
+                <p class="timeline-date">September 2024 &ndash; October 2025</p>
+              </div>
+              <ul class="detail-list">
+                <li>Started in technical support before taking on development work, contributing to internal applications and integrations.</li>
+                <li>Built and maintained a C# integration with the HubSpot API, automating processes used by the sales and support teams.</li>
+                <li>Made changes to existing C# backend code, wrote SQL scripts, and helped investigate issues involving databases and third-party integrations.</li>
+                <li>Worked with the development team to test changes, resolve application issues, and release updates.</li>
+              </ul>
+            </div>
+          </article>
 
-										<p>I currently develop and maintain a cloud-hosted scheduling and communication platform using C#, Blazor Server, SQL Server, and Azure App Services. I have designed and implemented secure payment processing systems using Stripe and built REST API integrations with HubSpot that reduced manual business processes by 60%.</p>
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <h3>IT Support &amp; STEM Ambassador</h3>
+                  <p class="timeline-company">The Brilliant Club</p>
+                </div>
+                <p class="timeline-date">June 2022 &ndash; June 2023</p>
+              </div>
+              <ul class="detail-list">
+                <li>Provided IT support to students, troubleshooting hardware and software problems and helping users with technical issues.</li>
+                <li>Supported educational activities and explained technical concepts to people with different levels of experience.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-										<p>I focus on clean architecture, performance optimisation, and scalable system design. Alongside my professional work, I build Android applications in Kotlin and maintain personal cloud infrastructure through self-hosted NAS systems.</p>
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-heading section-heading-wide">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools I work with</h2>
+          <p class="section-lead">The technologies I use most often to build, integrate, and maintain systems.</p>
+        </div>
 
-										<p>Based in West Yorkshire. Open to backend, cloud, and software engineering opportunities.</p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>C#</li>
+              <li>SQL</li>
+              <li>JavaScript</li>
+              <li>Kotlin</li>
+              <li>Visual Basic</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Frameworks</h3>
+            <ul class="tag-list">
+              <li>.NET</li>
+              <li>ASP.NET MVC</li>
+              <li>Blazor</li>
+              <li>Razor</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Databases &amp; Integrations</h3>
+            <ul class="tag-list">
+              <li>SQL Server</li>
+              <li>REST APIs</li>
+              <li>SAP Business One</li>
+              <li>HubSpot API</li>
+              <li>Stripe API</li>
+              <li>CardStream</li>
+            </ul>
+          </div>
+          <div class="skill-card">
+            <h3>Tools &amp; Infrastructure</h3>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub Actions</li>
+              <li>Azure App Services</li>
+              <li>IIS</li>
+              <li>CI/CD</li>
+              <li>Windows Services</li>
+              <li>Topshelf</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-			<section class="colorlib-experience" data-section="experience">
-				<div class="colorlib-narrow-content">
-					
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Professional Experience</span>
-							<h2 class="colorlib-heading animate-box">Work Experience</h2>
-						</div>
-					</div>
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-heading section-heading-wide">
+          <p class="eyebrow">Education</p>
+          <h2>Education</h2>
+        </div>
+        <div class="education-grid">
+          <article class="edu-card">
+            <p class="timeline-date">2021 &ndash; 2024</p>
+            <h3>Nottingham Trent University</h3>
+            <p class="edu-degree">BSc (Hons) Computer Science</p>
+            <p class="edu-grade">Grade: 2:1</p>
+          </article>
+          <article class="edu-card">
+            <p class="timeline-date">2019 &ndash; 2021</p>
+            <h3>Leeds City College</h3>
+            <p class="edu-degree">Level 3 Diploma in Computer Science</p>
+            <p class="edu-grade">Grade: Distinction, Distinction, Distinction</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-					<div class="row">
-						<div class="col-md-12">
-							<div class="timeline-centered">
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading-wide">
+          <p class="eyebrow">Projects</p>
+          <h2>A few things I've built</h2>
+          <p class="section-lead">Personal projects and experiments that show what I like learning and building outside of work.</p>
+        </div>
 
-								<!-- Current Role -->
-								<article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-									<div class="timeline-entry-inner">
+        <div class="project-grid">
+          <article class="project-card">
+            <a class="project-image" href="https://github.com/rohan3123/Face-detection-system" target="_blank" rel="noopener noreferrer">
+              <img src="images/blog-1.jpg" alt="Face detection system project preview" width="800" height="533" loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <p class="project-type">Final year project</p>
+              <h3><a href="https://github.com/rohan3123/Face-detection-system" target="_blank" rel="noopener noreferrer">Face detection system</a></h3>
+              <p>A final year project using OpenCV to detect faces, identify features, and encrypt and save them locally on the device.</p>
+            </div>
+          </article>
 
-									<div class="timeline-icon color-1">
-										<i class="icon-briefcase"></i>
-									</div>
+          <article class="project-card">
+            <a class="project-image" href="https://github.com/rohan3123/Minecraft-fried-egg-mod" target="_blank" rel="noopener noreferrer">
+              <img src="images/blog-2.jpg" alt="Minecraft fried egg mod project preview" width="800" height="554" loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <p class="project-type">Game mod</p>
+              <h3><a href="https://github.com/rohan3123/Minecraft-fried-egg-mod" target="_blank" rel="noopener noreferrer">Minecraft fried egg mod</a></h3>
+              <p>A Minecraft mod that adds a fried egg item and other experimental bits to the game. Built because sometimes learning should be fun.</p>
+            </div>
+          </article>
 
-									<div class="timeline-label">
-										<h2>
-										Software Developer 
-										<span>2025 – Present</span>
-										</h2>
-										<p><strong>Salon Tracker Software</strong> | West Yorkshire</p>
+          <article class="project-card">
+            <a class="project-image" href="https://github.com/rohan3123/Rotor-algorithm-" target="_blank" rel="noopener noreferrer">
+              <img src="images/blog-3.jpg" alt="Rotor system project preview" width="800" height="533" loading="lazy" decoding="async">
+            </a>
+            <div class="project-body">
+              <p class="project-type">Web / systems project</p>
+              <h3><a href="https://github.com/rohan3123/Rotor-algorithm-" target="_blank" rel="noopener noreferrer">Rotor system</a></h3>
+              <p>A cloud-based rotor algorithm hosted with Apache Tomcat that uses a SQL database to assign shifts to staff.</p>
+            </div>
+          </article>
+        </div>
 
-										<p>
-										At Salon Tracker, I build and maintain a cloud-based platform that helps salons run smoothly. Using C#, Blazor Server, and SQL, I develop new features while keeping the system reliable and scalable.
-										</p>
+        <div class="section-actions">
+          <a class="btn btn-secondary" href="https://github.com/rohan3123" target="_blank" rel="noopener noreferrer">See more on GitHub</a>
+        </div>
+      </div>
+    </section>
 
-										<p>
-										I designed secure payment flows with Stripe, created REST API integrations with HubSpot to automate CRM workflows, and improved backend services for performance and maintainability.
-										</p>
+  </main>
 
-										<p>
-										Deploying applications on Azure, I ensure services are reliable and ready to scale. My work simplifies complex systems, turning technical challenges into practical solutions that support the business.
-										</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Rohan Gazi. Made in West Yorkshire, with too much tea.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
 
-									</div>
-									</div>
-								</article>
-
-								<!-- Previous Role -->
-								<article class="timeline-entry animate-box" data-animate-effect="fadeInLeft">
-									<div class="timeline-entry-inner">
-
-									<div class="timeline-icon color-2">
-										<i class="icon-briefcase"></i>
-									</div>
-
-									<div class="timeline-label">
-										<h2>
-										Support Technician & Junior Developer
-										<span>2024 – 2025</span>
-										</h2>
-										<p><strong>Salon Tracker Software</strong> | West Yorkshire</p>
-
-										<p>
-										Provided technical support while contributing to software development projects. Built API integrations, optimized SQL databases, and maintained internal tools.
-										</p>
-
-										<p>
-										Collaborated with developers to test and deploy new features, improve system stability, and streamline workflows, gaining hands-on experience in both client support and software engineering.
-										</p>
-
-									</div>
-									</div>
-								</article>
-
-								<!-- Education Marker -->
-								<article class="timeline-entry begin animate-box" data-animate-effect="fadeInBottom">
-									<div class="timeline-entry-inner">
-									<div class="timeline-icon color-none"></div>
-									</div>
-								</article>
-
-							</div>
-						</div>
-					</div>
-
-				</div>
-			</section>
-
-			<section class="colorlib-skills" data-section="skills">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<h2 class="colorlib-heading animate-box">My Skills</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-							<p>I'm an <strong>ENTHUSIASTIC</strong> devloper. Here are a couple of <strong>Core</strong> technologies and <strong>TOOLS</strong> I use in production systems:</p>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-3 animate-box">
-						<div class="services color-1">
-							<span class="icon2"><i class="icon-code"></i></span>
-							<h3>C# / .NET</h3>
-						</div>
-						</div>
-
-						<div class="col-md-3 animate-box">
-						<div class="services color-2">
-							<span class="icon2"><i class="icon-database"></i></span>
-							<h3>SQL Server</h3>
-						</div>
-						</div>
-
-						<div class="col-md-3 animate-box">
-						<div class="services color-3">
-							<span class="icon2"><i class="icon-cloud"></i></span>
-							<h3>Azure Services</h3>
-						</div>
-						</div>
-
-						<div class="col-md-3 animate-box">
-						<div class="services color-4">
-							<span class="icon2"><i class="icon-credit-card"></i></span>
-							<h3>Stripe API</h3>
-						</div>
-						</div>
-
-						<div class="col-md-3 animate-box">
-						<div class="services color-5">
-							<span class="icon2"><i class="icon-briefcase"></i></span>
-							<h3>HubSpot API</h3>
-						</div>
-						</div>
-
-						<div class="col-md-3 animate-box">
-						<div class="services color-6">
-							<span class="icon2"><i class="icon-android"></i></span>
-							<h3>Kotlin (Android)</h3>
-						</div>
-						</div>
-
-						<div class="col-md-3 animate-box">
-						<div class="services color-7">
-							<span class="icon2"><i class="icon-github"></i></span>
-							<h3>Git</h3>
-						</div>
-						</div>
-
-						<div class="col-md-3 animate-box">
-						<div class="services color-8">
-							<span class="icon2"><i class="icon-server"></i></span>
-							<h3>REST APIs</h3>
-						</div>
-						</div>
-					</div>
-				</div>
-			</section>
-			
-
-			<section class="colorlib-education" data-section="education">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<h2 class="colorlib-heading animate-box">Education</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12 animate-box" data-animate-effect="fadeInLeft">
-							<div class="fancy-collapse-panel">
-								<div class="panel-group" id="accordion" role="tablist" aria-multiselectable="true">
-									<div class="panel panel-default">
-									    <div class="panel-heading" role="tab" id="headingOne">
-									        <h4 class="panel-title">
-									            <a> Bachelor`s Degree Of Computer Science</a>
-									        </h4>
-									    </div>
-									    <div>
-									         <div class="panel-body">
-									            <div class="row">
-										      		<div class="col-md-6">
-										      			<p> Nottingham Trent University</p>
-										      		</div>
-										      		<div class="col-md-6">
-										      			<p> Grade: 2.1</p>
-										      		</div>
-										      	</div>
-									         </div>
-									    </div>
-									</div>
-									<div class="panel panel-default">
-									    <div class="panel-heading" role="tab" id="headingOne">
-									        <h4 class="panel-title">
-									            <a> Level 3 Diploma Of Computer Science</a>
-									        </h4>
-									    </div>
-									    <div>
-									         <div class="panel-body">
-									            <div class="row">
-										      		<div class="col-md-6">
-										      			<p> Leeds City College</p>
-										      		</div>
-										      		<div class="col-md-6">
-										      			<p> Grade: Distinction, Distinction, Distinction</p>
-										      		</div>
-										      	</div>
-									         </div>
-									    </div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section class="colorlib-blog" data-section="blog">
-				<div class="colorlib-narrow-content">
-					<div class="row">
-						<div class="col-md-6 col-md-offset-3 col-md-pull-3 animate-box" data-animate-effect="fadeInLeft">
-							<span class="heading-meta">Portfolio</span>
-							<h2 class="colorlib-heading">My Best Work</h2>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/rohan3123/Face-detection-system" target="_blank" class="blog-img"><img src="images/blog-1.jpg" class="img-responsive"></a>
-								<div class="desc">
-									<h3><a>Face detection system</a></h3>
-									<p>Final year project that uses Open CV to detect faces identify features and encrypt and save them locally to the device.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInRight">
-							<div class="blog-entry">
-								<a href="https://github.com/rohan3123/Minecraft-fried-egg-mod" target="_blank" class="blog-img"><img src="images/blog-2.jpg" class="img-responsive"></a>
-								<div class="desc">
-									<h3><a>Minecraft Mod</a></h3>
-									<p>A Minecraft game mod that adds fried egg item and other experemental things to the game.</p>
-								</div>
-							</div>
-						</div>
-						<div class="col-md-4 col-sm-6 animate-box" data-animate-effect="fadeInLeft">
-							<div class="blog-entry">
-								<a href="https://github.com/rohan3123/Rotor-algorithm-" target="_blank" class="blog-img"><img src="images/blog-3.jpg" class="img-responsive"></a>
-								<div class="desc">
-									<h3><a>Rotor system</a></h3>
-									<p>A cloud based rotor algorithm hosted with Apache Tomcat that uses sql database to assign shifts to staff.</p>
-								</div>
-							</div>
-						</div>
-					</div>
-					<div class="row">
-						<div class="col-md-12 animate-box">
-							<p><a href="#" class="btn btn-primary btn-lg btn-load-more" onclick="window.open('https://github.com/rohan3123')" style="color: black;">GitHub <i></i></a></p>
-						</div>
-					</div>
-				</div>
-			</section>
-
-		</div><!-- end:colorlib-main -->
-	</div><!-- end:container-wrap -->
-	</div><!-- end:colorlib-page -->
-
-	<!-- jQuery -->
-	<script src="js/jquery.min.js"></script>
-	<!-- Waypoints -->
-	<script src="js/jquery.waypoints.min.js"></script>
-	<!-- Flexslider -->
-	<script src="js/jquery.flexslider-min.js"></script>
-	<!-- Counters -->
-	<script src="js/jquery.countTo.js"></script>
-	<!-- MAIN JS -->
-	<script src="js/main.js"></script>
-
-	</body>
+  <script src="js/main.js" defer></script>
+</body>
 </html>
-
